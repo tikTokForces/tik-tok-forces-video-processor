@@ -1,0 +1,2 @@
+# Video processing dependencies
+# Add specific requirements for video processing modules
